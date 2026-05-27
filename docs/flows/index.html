@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PM Air Filter IoT — Feature Flow Hub</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      :root { color-scheme: light; }
+      body { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", "Noto Sans Thai", sans-serif; }
+      .card-hover { transition: transform .15s ease, box-shadow .15s ease; }
+      .card-hover:hover { transform: translateY(-2px); box-shadow: 0 10px 25px -10px rgb(15 23 42 / 0.25); }
+    </style>
+  </head>
+  <body class="bg-slate-50 text-slate-900">
+
+    <header class="bg-gradient-to-r from-indigo-700 to-violet-700 text-white">
+      <div class="max-w-6xl mx-auto px-6 py-10">
+        <p class="text-xs uppercase tracking-widest opacity-80">PM Air Filter IoT</p>
+        <h1 class="text-3xl md:text-4xl font-bold mt-1">Feature Flow Hub</h1>
+        <p class="mt-2 text-indigo-100 max-w-3xl">
+          ภาพรวม cross-component flow ของโปรเจกต์ retrofit DIY air purifier — ESP8266 + PMS7003 + relay
+          อ่านค่า PM2.5 และคุมพัดลมอัตโนมัติ (ไม่แตะระบบโอโซน).
+        </p>
+      </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 py-10">
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+
+        <a
+          href="./202605271542-pm25-auto-fan-flow.html"
+          class="card-hover block bg-white rounded-xl border border-slate-200 p-5 no-underline"
+        >
+          <div class="flex items-start justify-between gap-3">
+            <h3 class="font-semibold text-slate-900">PM2.5 Auto-Fan</h3>
+            <span class="text-[10px] uppercase font-semibold px-2 py-0.5 rounded bg-amber-100 text-amber-700">
+              ● in-progress
+            </span>
+          </div>
+          <p class="text-sm text-slate-600 mt-2">
+            ESP8266 + PMS7003/G7 อ่านฝุ่น, hysteresis 35/20 µg/m³, สั่ง relay เปิด-ปิดพัดลม AC. ระบบโอโซนแยก manual ตามเดิม.
+          </p>
+          <div class="mt-3 flex flex-wrap gap-1.5 text-[11px]">
+            <span class="bg-indigo-50 text-indigo-700 px-2 py-0.5 rounded">esp8266</span>
+            <span class="bg-emerald-50 text-emerald-700 px-2 py-0.5 rounded">pms7003</span>
+            <span class="bg-amber-50 text-amber-700 px-2 py-0.5 rounded">relay-ac</span>
+          </div>
+        </a>
+
+      </div>
+
+      <footer class="text-xs text-slate-500 pt-10 mt-10 border-t border-slate-200">
+        <p>
+          เพิ่ม feature → สร้างไฟล์ <code>yyyyMMddHHmm-&lt;slug&gt;-flow.html</code> ใน
+          <code>docs/flows/</code> แล้วเพิ่มการ์ดในไฟล์นี้.
+        </p>
+      </footer>
+    </main>
+  </body>
+</html>
